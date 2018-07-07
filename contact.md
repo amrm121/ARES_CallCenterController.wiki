@@ -1,1 +1,0 @@
-Contact: amrm at cin.ufpe.br
